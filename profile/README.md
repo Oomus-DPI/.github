@@ -192,11 +192,11 @@ Oomus is evolving toward:
 
 ## Website
 
-https://oomus.org
+https://oomus.io
 
 ## Verification Platform
 
-https://verify.oomus.org
+https://verify.oomus.io
 
 ---
 
@@ -216,7 +216,7 @@ We support and collaborate around:
 
 📩 ceo@oomus.org
 
-🌍 https://oomus.org
+🌍 https://oomus.io
 
 ---
 
